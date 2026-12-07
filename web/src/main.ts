@@ -224,6 +224,7 @@ function frameCamera() {
   const sk = ui.garment === "skirt" || ui.garment === "scarf+skirt";
   const far = mobile ? 1.3 : 1;
   if (ui.closeup) { controls.target.set(0, 1.4, 0.08); camera.position.set(0.12, 1.45, 0.08 + 0.55 * far); }
+  else if (ui.garment === "cape") { controls.target.set(0, 1.15, 0); camera.position.set(1.45, 1.55, -1.1 * far); }
   else if (sk) { controls.target.set(0, 1.0, 0); camera.position.set(1.0, 1.35, 2.5 * far); }
   else { controls.target.set(0, 1.27, 0); camera.position.set(0.62, 1.5, 1.7 * far); }
 }
