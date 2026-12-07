@@ -13,6 +13,14 @@ This repository provides a simplified implementation of Neural Deformable Optimi
 - **2026-12-06** We released the **simplified** implementation.
 - **2026-12-04** We released the [paper](https://zhoujingyu.com/nedo.pdf) and [video](https://www.youtube.com/watch?v=L8yE6wU7ZVw).
 
+
+## Fork addition: WebGPU virtual try-on (`web/`) / 分支新增：WebGPU 虚拟试穿
+
+> Fork by tigerrun123, branch `web-tryon`. **Not part of the upstream release.** All credit for NeDO goes to the authors above (Apache-2.0).
+
+- **EN:** `web/` is a browser port of NeDO *inference*. The pretrained network from `checkpoints/2026-12-05.pt` is exported by `scripts/export_web_weights.py` and runs in WebGPU compute shaders. It drives a virtual try-on demo with a scarf, cape and skirt, silk/cotton/velvet fabrics and a sapphire pendant necklace, live at https://nedo-tryon.pages.dev. It is verified against the upstream PyTorch forward pass. It omits cloth self-contact and DAT. See [web/README.md](web/README.md).
+- **中文：** `web/` 把 NeDO 推理移植到浏览器：用 `scripts/export_web_weights.py` 从 `checkpoints/2026-12-05.pt` 导出预训练网络，在 WebGPU 计算着色器中运行，用于丝巾、披肩、半身裙的虚拟试穿，面料有真丝、棉、丝绒，并搭配蓝宝石吊坠项链。在线演示：https://nedo-tryon.pages.dev 。结果已与上游 PyTorch 前向逐项核对，暂不含布料自碰撞和 DAT。详见 [web/README.md](web/README.md)。
+
 ## Installation
 
 Requirements: Linux with an NVIDIA GPU (CUDA 12).

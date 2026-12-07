@@ -5,3 +5,7 @@ __pycache__/
 outputs/
 .cache/
 .DS_Store
+
+# web port
+web/node_modules/
+web/dist/

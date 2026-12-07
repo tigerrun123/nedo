@@ -1,0 +1,43 @@
+:root { --bg: #15130f; --panel: rgba(22, 20, 17, 0.82); --line: rgba(255, 236, 210, 0.14); --text: #f4ece0; --muted: #b8ab98; --accent: #d9b27c; --accent2: #6f8cff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.4 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; overflow: hidden; }
+#app, canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.hud { position: fixed; left: 12px; top: 12px; padding: 8px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); backdrop-filter: blur(8px); pointer-events: none; min-width: 210px; }
+.hud b { color: var(--text); font-weight: 600; }
+.hud .badge { display: inline-block; margin-bottom: 4px; padding: 1px 6px; border-radius: 6px; background: linear-gradient(90deg, #3c4fa8, #6f8cff); color: #fff; font-family: inherit; font-size: 11px; }
+.panel { position: fixed; right: 12px; top: 12px; width: 300px; max-height: calc(100% - 24px); overflow: auto; padding: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; backdrop-filter: blur(10px); }
+.panel h1 { font-size: 16px; margin: 0 0 2px; letter-spacing: 0.02em; }
+.panel .sub { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
+.group { margin: 10px 0; }
+.group > label { display: block; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button, .row button { flex: 1 1 auto; padding: 7px 9px; border-radius: 9px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.seg button.on, .row button.on { background: linear-gradient(180deg, rgba(217, 178, 124, 0.35), rgba(217, 178, 124, 0.18)); border-color: rgba(217, 178, 124, 0.7); }
+.swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+.swatches button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.25); cursor: pointer; padding: 0; }
+.swatches button.on { border-color: #fff; box-shadow: 0 0 0 2px var(--accent); }
+.row { display: flex; gap: 6px; flex-wrap: wrap; }
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+.card { position: fixed; left: 12px; bottom: 12px; width: 290px; padding: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; backdrop-filter: blur(10px); }
+.card .item { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.card .item:last-of-type { border-bottom: 0; }
+.card .name { font-weight: 600; }
+.card .mat { color: var(--muted); font-size: 11.5px; }
+.card .price { color: var(--accent); font-weight: 700; white-space: nowrap; }
+.card .cta { display: block; margin-top: 8px; text-align: center; padding: 8px; border-radius: 10px; background: linear-gradient(90deg, #b88a4e, #d9b27c); color: #1b140b; font-weight: 700; text-decoration: none; }
+.card .note { color: var(--muted); font-size: 11px; margin-top: 6px; }
+.foot { position: fixed; right: 12px; bottom: 8px; color: rgba(244, 236, 224, 0.55); font-size: 10.5px; text-align: right; pointer-events: auto; }
+.foot a { color: inherit; }
+.overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.overlay .box { max-width: 420px; margin: 16px; padding: 16px 18px; background: rgba(30, 20, 18, 0.92); border: 1px solid rgba(255, 140, 120, 0.4); border-radius: 14px; pointer-events: auto; }
+.overlay .box h2 { margin: 0 0 6px; font-size: 16px; }
+.toggle-panel { display: none; }
+@media (max-width: 760px) {
+  .panel { top: auto; bottom: 0; right: 0; left: 0; width: auto; max-height: 46%; border-radius: 16px 16px 0 0; padding: 12px; }
+  .panel.collapsed { transform: translateY(calc(100% - 44px)); }
+  .toggle-panel { display: block; position: absolute; right: 12px; top: 8px; background: none; border: 0; color: var(--accent); font-size: 13px; }
+  .card { top: 12px; bottom: auto; left: auto; right: 12px; width: 200px; padding: 9px; font-size: 12px; }
+  .card .mat, .card .note { display: none; }
+  .hud { min-width: 0; font-size: 10.5px; max-width: 46%; }
+  .foot { display: none; }
+}

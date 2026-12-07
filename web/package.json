@@ -1,0 +1,15 @@
+{
+  "name": "nedo-web-tryon",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 5180",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 5180",
+    "test:ref": "node scripts/test-reference.ts",
+    "test:browser": "node scripts/browser-test.mjs"
+  },
+  "dependencies": { "three": "^0.170.0" },
+  "devDependencies": { "@types/three": "^0.170.0", "@webgpu/types": "^0.1.51", "playwright": "^1.49.0", "typescript": "^5.7.2", "vite": "^6.0.3" }
+}

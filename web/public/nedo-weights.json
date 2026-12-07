@@ -1,0 +1,212 @@
+{
+ "source": "checkpoints/2026-12-05.pt (NeDO, Apache-2.0, Zhou et al.)",
+ "config": {
+  "width": 96,
+  "depth": 1,
+  "initial_scale": 0.0001
+ },
+ "parameters": 113574,
+ "tensors": [
+  {
+   "name": "input_encoder.0.weight",
+   "shape": [
+    96,
+    9
+   ],
+   "offset": 0,
+   "size": 864
+  },
+  {
+   "name": "input_encoder.0.bias",
+   "shape": [
+    96
+   ],
+   "offset": 864,
+   "size": 96
+  },
+  {
+   "name": "input_encoder.2.weight",
+   "shape": [
+    96,
+    96
+   ],
+   "offset": 960,
+   "size": 9216
+  },
+  {
+   "name": "input_encoder.2.bias",
+   "shape": [
+    96
+   ],
+   "offset": 10176,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.norm1.weight",
+   "shape": [
+    96
+   ],
+   "offset": 10272,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.norm1.bias",
+   "shape": [
+    96
+   ],
+   "offset": 10368,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.projection.weight",
+   "shape": [
+    96,
+    96
+   ],
+   "offset": 10464,
+   "size": 9216
+  },
+  {
+   "name": "blocks.0.projection.bias",
+   "shape": [
+    96
+   ],
+   "offset": 19680,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.norm2.weight",
+   "shape": [
+    96
+   ],
+   "offset": 19776,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.norm2.bias",
+   "shape": [
+    96
+   ],
+   "offset": 19872,
+   "size": 96
+  },
+  {
+   "name": "blocks.0.mlp.0.weight",
+   "shape": [
+    384,
+    96
+   ],
+   "offset": 19968,
+   "size": 36864
+  },
+  {
+   "name": "blocks.0.mlp.0.bias",
+   "shape": [
+    384
+   ],
+   "offset": 56832,
+   "size": 384
+  },
+  {
+   "name": "blocks.0.mlp.2.weight",
+   "shape": [
+    96,
+    384
+   ],
+   "offset": 57216,
+   "size": 36864
+  },
+  {
+   "name": "blocks.0.mlp.2.bias",
+   "shape": [
+    96
+   ],
+   "offset": 94080,
+   "size": 96
+  },
+  {
+   "name": "output_norm.weight",
+   "shape": [
+    96
+   ],
+   "offset": 94176,
+   "size": 96
+  },
+  {
+   "name": "output_norm.bias",
+   "shape": [
+    96
+   ],
+   "offset": 94272,
+   "size": 96
+  },
+  {
+   "name": "direction_head.0.weight",
+   "shape": [
+    96,
+    96
+   ],
+   "offset": 94368,
+   "size": 9216
+  },
+  {
+   "name": "direction_head.0.bias",
+   "shape": [
+    96
+   ],
+   "offset": 103584,
+   "size": 96
+  },
+  {
+   "name": "direction_head.2.weight",
+   "shape": [
+    3,
+    96
+   ],
+   "offset": 103680,
+   "size": 288
+  },
+  {
+   "name": "direction_head.2.bias",
+   "shape": [
+    3
+   ],
+   "offset": 103968,
+   "size": 3
+  },
+  {
+   "name": "scale_head.0.weight",
+   "shape": [
+    96,
+    96
+   ],
+   "offset": 103971,
+   "size": 9216
+  },
+  {
+   "name": "scale_head.0.bias",
+   "shape": [
+    96
+   ],
+   "offset": 113187,
+   "size": 96
+  },
+  {
+   "name": "scale_head.2.weight",
+   "shape": [
+    3,
+    96
+   ],
+   "offset": 113283,
+   "size": 288
+  },
+  {
+   "name": "scale_head.2.bias",
+   "shape": [
+    3
+   ],
+   "offset": 113571,
+   "size": 3
+  }
+ ]
+}
